@@ -1,8 +1,5 @@
 @charset "UTF-8";
 @import url("../webfonts/Angelic_Peace/stylesheet.css");
-@import url("../webfonts/Stargod/stylesheet.css");
-@import url("../webfonts/Cute_Dino/stylesheet.css");
-@import url("../webfonts/Cute_Roti/stylesheet.css");
 @import url("../webfonts/CinzelDecorative_Bold/stylesheet.css");
 
 
@@ -228,32 +225,27 @@ ul li:hover a {
 /* 3. Style of the little popup box (Matches image perfectly) */
 .pop-square {
     position: absolute;
-    bottom: 25%;
+    bottom: -13%;
     left: 50%;
     transform: translateX(-50%) scale(0.9);
     background-color: #F9CCE7;
     color: #ffffff;
-    border: 1.5px solid #ffffff;
-    font-size: 15px;
-	padding-bottom: 10px;
-	padding-left: 10px;
-	padding-right: 35px;
+    border: 2px solid #ffffff;
+    font-size: 13px;
     font-weight: bold;
     white-space: nowrap; /* Prevents text from wrapping to a new line */
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Soft shadow for depth */
-    /* Hidden by default */
-    opacity: 0;
     visibility: hidden;
     transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
     pointer-events: none; /* Mouse moves right through it so it doesn't flicker */
     z-index: 10;
     text-shadow: 1px 2px 2px #B77DD0;
     border-radius: 10px;
-    width: 40px;
     font-family: "CinzelDecorative Bold";
-    height: 15px;
+    padding: 3px;  
+    width: auto;       
+    height: auto;  
 }
-
 /* 4. Hover states: Show the little box and focus the image */
 .image-hover-container:hover .pop-square {
   opacity: 1;
@@ -263,7 +255,7 @@ ul li:hover a {
 
 /* Optional: slightly dim the image background so the white border pops out more */
 .image-hover-container:hover .thumbnail {
-  opacity: 0.9;
+    opacity: 0.9;
 }
 .title {
     margin-top: 5px;
@@ -548,7 +540,7 @@ nav ul li {
 	padding-left: 0px;
 }
 .thumbnail {
-	width: 100%;
+    width: 100%;
 }
 .footer_column {
 	width: 100%;
@@ -616,7 +608,7 @@ nav ul li {
 	width: 100%;
 }
 .thumbnail {
-	width: 50%;
+    width: 50%;
 }
 .text_column {
 	width: 100%;
