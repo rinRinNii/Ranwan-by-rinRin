@@ -226,7 +226,7 @@ ul li:hover a {
   overflow: visible; /* Keeps the popup from being cut off at image edges */
 }
 /* 3. Style of the little popup box (Matches image perfectly) */
-.pop-square {
+.pop-square-moran {
     position: absolute;
     bottom: 25%;
     left: 50%;
@@ -235,8 +235,10 @@ ul li:hover a {
     color: #ffffff;
     border: 1.5px solid #ffffff;
     font-size: 15px;
+	padding-bottom: 10px;
+	padding-left: 10px;
+	padding-right: 35px;
     font-weight: bold;
-    padding: 8px 16px;
     white-space: nowrap; /* Prevents text from wrapping to a new line */
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Soft shadow for depth */
     /* Hidden by default */
