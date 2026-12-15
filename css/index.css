@@ -202,9 +202,10 @@ ul li:hover a {
 	padding-left: 25px;
 	padding-right: 25px;
 }
-.thumbnail {
-
+.thumbnail:hover {
+	transform: scale(1.1);
 }
+
 .thumbnail_align {
 	text-align: center;
 }
@@ -215,6 +216,7 @@ ul li:hover a {
 	border-radius: 190px;
 	height: 100px;
 	margin-left: auto;
+	transition: transform 0.3s ease-in-out;
 }
 .title {
     margin-top: 5px;
