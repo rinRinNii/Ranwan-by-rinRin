@@ -52,12 +52,21 @@
   <!-- Stats Gallery Section -->
   <div class="gallery">
     <div class="columns">
-      <p class="thumbnail_align"> <img src="images/二哈 漫画 __ Mo Ran.jpg" alt="" class="thumbnail"/> </p>
+      <p class="thumbnail_align"> 
+<!-- Wrapper container that handles the hover effect -->
+        <span class="image-hover-container">
+			<img src="images/二哈 漫画 __ Mo Ran.jpg" alt="" class="thumbnail"/> 
+<!-- The little box from your image -->
+          <span class="pop-square">Mo Ran</span>
+        </span>			
+		</p>
       <h4 class="title">mo ran (墨燃)</h4>
 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.</p>
     </div>
+	<!--character pictures-->
     <div class="columns">
-      <p class="thumbnail_align"> <img src="images/wanningning.jpg" alt="" class="thumbnail"/> </p>
+      <p class="thumbnail_align"> 
+		  <img src="images/wanningning.jpg" alt="" class="thumbnail"/> </p>
       <h4 class="title">chu wanning (楚晚宁)</h4>
       <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.</p>
     </div>
@@ -105,7 +114,7 @@
 <!-- PLACED JAVASCRIPT HERE -->
 <script>
     // Customize your sticker elements here!
-    const stickerList = ['🐺', '🐱', '🐾', '🌸', '✨', '💜', '💛', '⚡','❄️',''];
+    const stickerList = ['🐺', '🐱', '🐾', '🌸', '✨', '💜', '💛','❄️','🥟'];
     const container = document.getElementById('stickerContainer');
 
     function createSticker() {

@@ -218,6 +218,51 @@ ul li:hover a {
 	margin-left: auto;
 	transition: transform 0.3s ease-in-out;
 }
+/* 1. The image wrapper anchor */
+.image-hover-container {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  overflow: visible; /* Keeps the popup from being cut off at image edges */
+}
+/* 3. Style of the little popup box (Matches image perfectly) */
+.pop-square {
+    position: absolute;
+    bottom: 25%;
+    left: 50%;
+    transform: translateX(-50%) scale(0.9);
+    background-color: #F9CCE7;
+    color: #ffffff;
+    border: 1.5px solid #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px 16px;
+    white-space: nowrap; /* Prevents text from wrapping to a new line */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Soft shadow for depth */
+    /* Hidden by default */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+    pointer-events: none; /* Mouse moves right through it so it doesn't flicker */
+    z-index: 10;
+    text-shadow: 1px 2px 2px #B77DD0;
+    border-radius: 10px;
+    width: 40px;
+    font-family: "CinzelDecorative Bold";
+    height: 15px;
+}
+
+/* 4. Hover states: Show the little box and focus the image */
+.image-hover-container:hover .pop-square {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) scale(1); /* Smoothly pops to scale */
+}
+
+/* Optional: slightly dim the image background so the white border pops out more */
+.image-hover-container:hover .thumbnail {
+  opacity: 0.9;
+}
 .title {
     margin-top: 5px;
     margin-right: 5px;
